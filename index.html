@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pawzii — Coming Soon</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: auto;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  position: relative;
+  background: #000;
+}
+
+.hero-scene {
+  position: relative;
+  width: 100%;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(255, 255, 255, 0.04) 35%,
+    rgba(0, 0, 0, 0.15) 100%
+  );
+}
+
+.content {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 6px 24px 20px;
+  text-align: center;
+  width: min(760px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.logo-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 6px;
+}
+
+.logo-img {
+  width: 180px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  background: transparent;
+  padding: 0;
+  box-shadow: none;
+}
+
+.divider-line {
+  width: 60px;
+  height: 2px;
+  background: #2A9D8F;
+  margin: 0 auto 8px;
+  border-radius: 2px;
+}
+
+.coming-soon-text {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(40px, 7vw, 78px);
+  font-weight: 700;
+  color: #1A1A1A;
+  line-height: 1;
+  letter-spacing: -1px;
+  margin: 0 0 8px;
+  text-shadow: 0 2px 16px rgba(255,255,255,0.38);
+}
+
+.coming-soon-text em {
+  font-style: italic;
+  color: #2A9D8F;
+}
+
+.tagline {
+  font-size: clamp(13px, 1.8vw, 17px);
+  color: #2A1A10;
+  font-weight: 400;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0 auto 12px;
+  opacity: 0.9;
+}
+
+.tagline strong {
+  font-weight: 600;
+  color: #1A1A1A;
+}
+
+.social-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 0;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s;
+  color: #ffffff;
+  background: linear-gradient(135deg, #2A9D8F 0%, #1f7a6d 100%);
+  box-shadow: 0 8px 24px rgba(42,157,143,0.28);
+}
+
+.social-link:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 28px rgba(42,157,143,0.35);
+}
+
+.bottom-note {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  z-index: 3;
+  font-size: 13px;
+  color: #1A1A1A;
+  font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+  text-shadow: 0 1px 4px rgba(255,255,255,0.65);
+  opacity: 1;
+  pointer-events: none;
+}
+
+.bottom-note span {
+  color: #1A1A1A;
+  font-weight: 700;
+}
+</style>
+</head>
+<body>
+
+<div class="hero-scene">
+  <img class="hero-image" src="Pawziibg.jpeg" alt="Pawzii background">
+  <div class="overlay"></div>
+
+  <div class="content">
+    <div class="logo-row">
+      <img class="logo-img" src="Tlogo-removebg-preview-removebg-preview.png" alt="Pawzii logo">
+    </div>
+
+    <div class="divider-line"></div>
+
+    <h1 class="coming-soon-text">
+      Coming <em>Soon</em>
+    </h1>
+
+    <p class="tagline">
+      Pawzii is getting dressed up ✨<br>
+      <strong>Handcrafted dog fashion</strong> — lehengas, sherwanis, kurtas &amp; many more —
+      custom made for your furry best friend. 🐾
+    </p>
+
+    <div class="social-row">
+      <a href="https://instagram.com/pawzii.co" target="_blank" class="social-link">
+        📸 Follow us on Instagram
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="bottom-note">
+  Made with love ♥️🐾 for <span>Chillie &amp; Pepper</span>
+</div>
+
+
+</body>
+</html>
