@@ -212,6 +212,64 @@ body {
   }
 }
 
+@media (max-width: 768px) {
+  html, body {
+    height: auto;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .hero-scene {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-image {
+    position: relative;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    order: 2;
+  }
+
+  .overlay {
+    display: none;
+  }
+
+  .content {
+    position: relative;
+    z-index: 2;
+    order: 1;
+    padding: 12px 20px 16px;
+    width: 100%;
+    background: #FAF8F3;
+  }
+
+  .logo-img {
+    width: 120px;
+  }
+
+  .coming-soon-text {
+    font-size: 38px;
+  }
+
+  .tagline {
+    font-size: 13px;
+  }
+
+  .bottom-note {
+    position: relative;
+    order: 3;
+    right: auto;
+    bottom: auto;
+    text-align: center;
+    padding: 14px 16px;
+    background: #FAF8F3;
+    width: 100%;
+  }
+}
+
 </style>
 </head>
 <body>
